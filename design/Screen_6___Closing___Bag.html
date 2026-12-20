@@ -1,0 +1,414 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Atelier — Your Bag</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ff132ffc860526bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-ink': '#0B0814',
+        'velvet-violet': '#1A1033',
+        'aubergine': '#231642',
+        'warm-gold': '#D9B26F',
+        'champagne': '#F3E3C3',
+        'muted-lavender-grey': '#B7AACB',
+        'glint-ice': '#D7E8FF',
+        'glint-rose': '#F2C6D0',
+        'primary': '#D9B26F',
+        'on-primary': '#0B0814',
+        'surface': '#0B0814',
+        'on-surface': '#F3E3C3',
+        'on-surface-variant': '#B7AACB',
+        'surface-container-low': '#1A1033',
+        'surface-container': '#231642',
+        'outline': '#D9B26F',
+        'outline-variant': '#3D2E5E',
+        'error': '#FFB4AB',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'loupe-glide': '360ms',
+        'surface-enter': '420ms',
+        'surface-exit': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'loupe-glide': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'loupe-glide': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .wordmark-spacing {
+      letter-spacing: 0.28em;
+    }
+    .closing-scrim {
+      background: linear-gradient(90deg, rgba(11, 8, 20, 0.84) 0%, rgba(11, 8, 20, 0.62) 55%, rgba(11, 8, 20, 0.78) 100%);
+    }
+    .lumen-glow:hover {
+      box-shadow: 0 0 24px rgba(217, 178, 111, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-midnight-ink text-champagne font-body antialiased selection:bg-warm-gold selection:text-midnight-ink">
+
+  <div class="relative w-full min-h-screen bg-midnight-ink overflow-hidden flex flex-col justify-between">
+
+    <!-- Full-bleed background video under a dark overlay -->
+    <video autoplay muted loop playsinline aria-hidden="true" class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
+      <source src="https://res.cloudinary.com/vp90xv9o/video/upload/v1797754962/Screen_6.mp4" type="video/mp4">
+    </video>
+
+    <!-- Subtle dark overlay -->
+    <div aria-hidden="true" class="closing-scrim absolute inset-0 z-10 pointer-events-none"></div>
+
+    <!-- Top Navigation (Shell parity with Screens 1–5) -->
+    <header class="relative z-20 w-full border-b border-warm-gold/20 bg-midnight-ink/35 backdrop-blur-sm shrink-0">
+      <nav aria-label="Primary" class="max-w-full mx-auto px-gutter-lg md:px-page-margin h-20 grid grid-cols-3 items-center">
+
+        <!-- Left: Wordmark -->
+        <div class="flex items-center">
+          <a href="#top" class="font-display text-title-lg text-champagne uppercase wordmark-spacing whitespace-nowrap hover:text-warm-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">LUMEN ATELIER</span>
+          </a>
+        </div>
+
+        <!-- Centre: Navigation Links -->
+        <ul class="hidden md:flex items-center justify-center gap-gutter-xl">
+          <li>
+            <a href="#collections" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Collections</span>
+            </a>
+          </li>
+          <li>
+            <a href="#craft" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Craft</span>
+            </a>
+          </li>
+          <li>
+            <a href="#bespoke" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Bespoke</span>
+            </a>
+          </li>
+          <li>
+            <a href="#journal" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Journal</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right: Utility Icons -->
+        <div class="flex items-center justify-end gap-gutter-sm col-start-3">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">search</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">favorite</span>
+          </button>
+
+          <!-- Bag Icon + Gold "2" Badge -->
+          <div class="relative inline-flex items-center justify-center">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag, 2 items" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-warm-gold bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">shopping_bag</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="pointer-events-none absolute top-1 right-1 inline-flex items-center justify-center w-4 h-4 rounded-full bg-warm-gold text-midnight-ink font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </div>
+        </div>
+
+      </nav>
+    </header>
+
+    <!-- Main 2-Column Closing Area: Left Editorial + Footer / Right Open Glass Cart Drawer -->
+    <main class="relative z-20 flex-1 w-full px-gutter-lg md:px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+      <!-- Left Side (7 cols): Headline, Newsletter, Footer Strip -->
+      <section aria-label="Closing editorial and footer" class="lg:col-span-7 flex flex-col justify-between gap-gutter-xl pr-0 lg:pr-gutter-xl">
+
+        <!-- Top-Left Closing Headline + Newsletter -->
+        <div class="flex flex-col items-start gap-gutter-lg pt-gutter-xl">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-champagne text-balance">Wear the <em class="italic text-warm-gold font-normal">light.</em></h1>
+
+          <!-- Newsletter Field: "Receive the light" with Gold Arrow Button -->
+          <form class="w-full max-w-md flex flex-col gap-gutter-xs" onsubmit="return false;">
+            <label for="newsletter-email" data-design-text-token="label-sm" class="font-label text-label-sm text-warm-gold uppercase tracking-widest">Receive the light</label>
+            <div class="flex items-center bg-velvet-violet/55 backdrop-blur-md border border-warm-gold/45 focus-within:border-warm-gold rounded-sm overflow-hidden">
+              <input id="newsletter-email" type="email" placeholder="Receive the light — your email" aria-label="Email address for Lumen Atelier dispatches" class="flex-1 bg-transparent border-0 text-champagne placeholder:text-muted-lavender-grey/70 px-gutter-md py-gutter-md font-body text-body-md focus:ring-0">
+              <button type="submit" aria-label="Subscribe to newsletter" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-warm-gold text-midnight-ink hover:bg-champagne transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: &#39;wght&#39; 300;">arrow_forward</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Footer Strip: 4 Link Columns + Social Icons + Copyright -->
+        <footer class="w-full border-t border-warm-gold/25 pt-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-gold uppercase tracking-widest">Shop</span>
+              <a href="#collections" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Collections</a>
+              <a href="#bespoke" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Bespoke</a>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-gold uppercase tracking-widest">Craft</span>
+              <a href="#atelier" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">The Atelier</a>
+              <a href="#stones" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Provenance</a>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-gold uppercase tracking-widest">Care</span>
+              <a href="#care" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Ultrasonic Care</a>
+              <a href="#warranty" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Certification</a>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-gold uppercase tracking-widest">Contact</span>
+              <a href="#salons" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Private Salons</a>
+              <a href="#concierge" class="font-body text-body-sm text-muted-lavender-grey hover:text-champagne transition-colors">Concierge</a>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-warm-gold/15">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey">© 2027 Lumen Atelier</span>
+            <div class="flex items-center gap-gutter-md">
+              <!-- Thin line social icons -->
+              <a href="#instagram" aria-label="Instagram" class="text-champagne/80 hover:text-warm-gold transition-colors">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="#pinterest" aria-label="Pinterest" class="text-champagne/80 hover:text-warm-gold transition-colors">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M8 20l4-9"></path>
+                  <path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7"></path>
+                </svg>
+              </a>
+              <a href="#youtube" aria-label="Atelier Film" class="text-champagne/80 hover:text-warm-gold transition-colors">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                  <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </footer>
+
+      </section>
+
+      <!-- Right Side (5 cols): Open Glass Cart Drawer -->
+      <aside aria-label="Your Bag" class="lg:col-span-5 bg-velvet-violet/75 backdrop-blur-md border border-warm-gold/45 rounded-sm p-gutter-xl flex flex-col justify-between gap-gutter-md">
+
+        <!-- Drawer Header -->
+        <div class="flex items-center justify-between border-b border-warm-gold/25 pb-gutter-md">
+          <h2 id="bag-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne tabular-nums">Your Bag (2)</h2>
+          <button type="button" aria-label="Close bag" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-muted-lavender-grey hover:text-warm-gold transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">close</span>
+          </button>
+        </div>
+
+        <!-- Cart Items -->
+        <div class="flex flex-col gap-gutter-md">
+
+          <!-- Item 1 -->
+          <article class="flex items-center gap-gutter-md bg-aubergine/65 border border-warm-gold/25 rounded-sm p-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXVNeWBrS-zZ-fIv6E2U-9cAu_H10epkXCq-ht47iq4fto3m0nES5jGyTb7AZo-H-kxMNM9JfYFwwO34zKI_1_myJoOaud_OH4H38H-ZkbZoVHwNSHLz5k_T2fIhJrKREoZpXDkV5hizw-zgzqo_zKfepGE7uuSuNzWQ4LPanK_RByJ4EVbM6m9PZM_UzGn-bcTMKYOIs0u0be9HZnamwGECzeEWREcQTchMSzJfKcd_sJUdXj_FMy9AQ2LayW" alt="Teardrop Diamond Pendant" class="w-20 h-20 rounded-sm object-cover border border-warm-gold/35 shrink-0" data-stitch-original-src="9aa54c6f7acfb320===../../images/pendant_thumb_front.jpg">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-champagne">Teardrop Diamond Pendant</h3>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-warm-gold tabular-nums">₹1,85,000</span>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <div class="inline-flex items-center border border-warm-gold/40 rounded-sm bg-midnight-ink/60">
+                  <button type="button" aria-label="Decrease quantity" class="qty-dec px-gutter-sm py-gutter-xs text-muted-lavender-grey hover:text-warm-gold font-label text-label-sm cursor-pointer">−</button>
+                  <span class="qty-val px-gutter-sm font-label text-label-sm text-champagne tabular-nums">1</span>
+                  <button type="button" aria-label="Increase quantity" class="qty-inc px-gutter-sm py-gutter-xs text-muted-lavender-grey hover:text-warm-gold font-label text-label-sm cursor-pointer">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="flex items-center gap-gutter-md bg-aubergine/65 border border-warm-gold/25 rounded-sm p-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAerebXUQMhiKvjy5LPasTpyNjzkVNyeamE8o53CALpOgKGEp253k_9fr09fjBk-KrcyZpyL8aGuqxpfRbgRoDlou_eK99AVR7qccEIyMfyFtg5BDJMldEi61WUy8BU8B88ahtWRjN48vcPchpDA7xaOFYumJfhE5NNzg3ryZfCgPj-SMGuSKQHzo-SHapVmCzOXpL5yRlniT26FOY52ljT408NbDsAILBCGE61ArHSOheoNTHKnepCk6U" alt="Solitaire Ring" class="w-20 h-20 rounded-sm object-cover border border-warm-gold/35 shrink-0" data-stitch-original-src="92ce697c9b0c9bd6===../../images/collection_rings.jpg">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-champagne">Solitaire Ring</h3>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-warm-gold tabular-nums">₹2,40,000</span>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <div class="inline-flex items-center border border-warm-gold/40 rounded-sm bg-midnight-ink/60">
+                  <button type="button" aria-label="Decrease quantity" class="qty-dec px-gutter-sm py-gutter-xs text-muted-lavender-grey hover:text-warm-gold font-label text-label-sm cursor-pointer">−</button>
+                  <span class="qty-val px-gutter-sm font-label text-label-sm text-champagne tabular-nums">1</span>
+                  <button type="button" aria-label="Increase quantity" class="qty-inc px-gutter-sm py-gutter-xs text-muted-lavender-grey hover:text-warm-gold font-label text-label-sm cursor-pointer">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Toggles -->
+        <div class="flex flex-col gap-gutter-sm border-t border-b border-warm-gold/25 py-gutter-md">
+
+          <!-- Toggle 1: Complimentary gift box (ON) -->
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-champagne">Complimentary gift box</span>
+            <button type="button" role="switch" aria-checked="true" aria-label="Complimentary gift box" class="toggle-switch relative inline-flex items-center w-11 h-6 rounded-full bg-warm-gold border border-warm-gold transition-colors duration-state-change cursor-pointer shrink-0">
+              <span class="toggle-knob inline-block w-4 h-4 rounded-full bg-midnight-ink translate-x-6 transition-transform duration-state-change"></span>
+            </button>
+          </div>
+
+          <!-- Toggle 2: Add a handwritten note (OFF) -->
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-muted-lavender-grey">Add a handwritten note</span>
+            <button type="button" role="switch" aria-checked="false" aria-label="Add a handwritten note" class="toggle-switch relative inline-flex items-center w-11 h-6 rounded-full bg-aubergine border border-warm-gold/45 transition-colors duration-state-change cursor-pointer shrink-0">
+              <span class="toggle-knob inline-block w-4 h-4 rounded-full bg-muted-lavender-grey translate-x-1 transition-transform duration-state-change"></span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Subtotal + Checkout CTA -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-baseline justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-muted-lavender-grey">Subtotal</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne tabular-nums">₹4,25,000</span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="lumen-glow w-full inline-flex items-center justify-center bg-warm-gold text-midnight-ink border border-warm-gold rounded-sm px-gutter-xl py-gutter-md font-label text-label-lg hover:bg-champagne transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Proceed to Checkout</span>
+          </button>
+        </div>
+
+      </aside>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      // Toggle switches
+      const switches = document.querySelectorAll('.toggle-switch');
+      switches.forEach(function (sw) {
+        sw.addEventListener('click', function () {
+          const isOn = sw.getAttribute('aria-checked') === 'true';
+          const next = !isOn;
+          sw.setAttribute('aria-checked', String(next));
+          const knob = sw.querySelector('.toggle-knob');
+          if (next) {
+            sw.classList.remove('bg-aubergine', 'border-warm-gold/45');
+            sw.classList.add('bg-warm-gold', 'border-warm-gold');
+            if (knob) {
+              knob.classList.remove('bg-muted-lavender-grey', 'translate-x-1');
+              knob.classList.add('bg-midnight-ink', 'translate-x-6');
+            }
+          } else {
+            sw.classList.remove('bg-warm-gold', 'border-warm-gold');
+            sw.classList.add('bg-aubergine', 'border-warm-gold/45');
+            if (knob) {
+              knob.classList.remove('bg-midnight-ink', 'translate-x-6');
+              knob.classList.add('bg-muted-lavender-grey', 'translate-x-1');
+            }
+          }
+        });
+      });
+
+      // Quantity steppers
+      document.querySelectorAll('.qty-inc').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const valEl = btn.parentElement.querySelector('.qty-val');
+          if (valEl) valEl.textContent = String(parseInt(valEl.textContent, 10) + 1);
+        });
+      });
+      document.querySelectorAll('.qty-dec').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const valEl = btn.parentElement.querySelector('.qty-val');
+          if (valEl) {
+            const current = parseInt(valEl.textContent, 10);
+            if (current > 1) valEl.textContent = String(current - 1);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

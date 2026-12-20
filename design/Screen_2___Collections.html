@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Atelier — The Collections</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ff132ffc860526bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-ink': '#0B0814',
+        'velvet-violet': '#1A1033',
+        'aubergine': '#231642',
+        'warm-gold': '#D9B26F',
+        'champagne': '#F3E3C3',
+        'muted-lavender-grey': '#B7AACB',
+        'glint-ice': '#D7E8FF',
+        'glint-rose': '#F2C6D0',
+        'primary': '#D9B26F',
+        'on-primary': '#0B0814',
+        'surface': '#0B0814',
+        'on-surface': '#F3E3C3',
+        'on-surface-variant': '#B7AACB',
+        'surface-container-low': '#1A1033',
+        'surface-container': '#231642',
+        'outline': '#D9B26F',
+        'outline-variant': '#3D2E5E',
+        'error': '#FFB4AB',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'loupe-glide': '360ms',
+        'surface-enter': '420ms',
+        'surface-exit': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'loupe-glide': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'loupe-glide': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .wordmark-spacing {
+      letter-spacing: 0.28em;
+    }
+    .collections-video-band {
+      height: 405px;
+    }
+    .collections-video-scrim {
+      background: linear-gradient(
+        180deg,
+        rgba(11, 8, 20, 0.62) 0%,
+        rgba(11, 8, 20, 0.14) 38%,
+        rgba(11, 8, 20, 0.68) 76%,
+        rgba(11, 8, 20, 1) 100%
+      );
+    }
+    .lumen-glow:hover,
+    .card-hovered {
+      box-shadow: 0 12px 32px rgba(217, 178, 111, 0.26), 0 0 18px rgba(217, 178, 111, 0.2);
+    }
+    /* Visible thin gold horizontal scrollbar */
+    .gold-scrollbar {
+      scrollbar-width: thin;
+      scrollbar-color: #D9B26F rgba(26, 16, 51, 0.85);
+    }
+    .gold-scrollbar::-webkit-scrollbar {
+      height: 3px;
+    }
+    .gold-scrollbar::-webkit-scrollbar-track {
+      background: rgba(26, 16, 51, 0.85);
+      border-radius: 9999px;
+    }
+    .gold-scrollbar::-webkit-scrollbar-thumb {
+      background: #D9B26F;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-midnight-ink text-champagne font-body antialiased selection:bg-warm-gold selection:text-midnight-ink">
+
+  <div class="relative w-full min-h-screen bg-midnight-ink flex flex-col">
+
+    <!-- Top Video Band (~45% of 900px = 405px) -->
+    <section class="relative w-full collections-video-band overflow-hidden flex flex-col justify-between shrink-0">
+
+      <!-- Full-bleed video in the top band (muted, autoplay, looping, object-cover, unfiltered) -->
+      <video autoplay muted loop playsinline aria-hidden="true" class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
+        <source src="https://res.cloudinary.com/vp90xv9o/video/upload/v1797754877/Screen_2.mp4" type="video/mp4">
+      </video>
+
+      <!-- Dark gradient at the bottom (and subtle top edge for nav contrast) -->
+      <div aria-hidden="true" class="collections-video-scrim absolute inset-0 z-10 pointer-events-none"></div>
+
+      <!-- Top Navigation (Shell parity with Screen 1) -->
+      <header class="relative z-20 w-full border-b border-warm-gold/20 bg-midnight-ink/25 backdrop-blur-sm">
+        <nav aria-label="Primary" class="max-w-full mx-auto px-gutter-lg md:px-page-margin h-20 grid grid-cols-3 items-center">
+
+          <!-- Left: Wordmark -->
+          <div class="flex items-center">
+            <a href="#top" class="font-display text-title-lg text-champagne uppercase wordmark-spacing whitespace-nowrap hover:text-warm-gold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="title-lg">LUMEN ATELIER</span>
+            </a>
+          </div>
+
+          <!-- Centre: Navigation Links -->
+          <ul class="hidden md:flex items-center justify-center gap-gutter-xl">
+            <li>
+              <a href="#collections" aria-current="page" class="font-label text-label-md text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+                <span data-design-text-token="label-md">Collections</span>
+              </a>
+            </li>
+            <li>
+              <a href="#craft" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+                <span data-design-text-token="label-md">Craft</span>
+              </a>
+            </li>
+            <li>
+              <a href="#bespoke" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+                <span data-design-text-token="label-md">Bespoke</span>
+              </a>
+            </li>
+            <li>
+              <a href="#journal" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+                <span data-design-text-token="label-md">Journal</span>
+              </a>
+            </li>
+          </ul>
+
+          <!-- Right: Utility Icons -->
+          <div class="flex items-center justify-end gap-gutter-sm col-start-3">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">search</span>
+            </button>
+
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">favorite</span>
+            </button>
+
+            <!-- Bag Icon + Gold "1" Badge -->
+            <div class="relative inline-flex items-center justify-center">
+              <!-- COMPONENT: button-icon -->
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag, 1 item" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">shopping_bag</span>
+              </button>
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="pointer-events-none absolute top-1 right-1 inline-flex items-center justify-center w-4 h-4 rounded-full bg-warm-gold text-midnight-ink font-label text-label-sm tabular-nums">
+                <span data-design-text-token="label-sm">1</span>
+              </span>
+            </div>
+          </div>
+
+        </nav>
+      </header>
+
+      <!-- Video Overlay Heading -->
+      <div class="relative z-20 w-full px-gutter-lg md:px-page-margin pb-gutter-xl flex flex-col items-start gap-gutter-sm">
+        <!-- COMPONENT: typography-label -->
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-warm-gold uppercase tracking-widest">THE COLLECTIONS</span>
+
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-champagne text-balance">Four ways to <em class="italic text-warm-gold font-normal">catch</em> the light.</h1>
+      </div>
+
+    </section>
+
+    <!-- Lower Section: Filter Pills + Horizontal Scroll Gallery -->
+    <main class="relative z-20 flex-1 w-full px-gutter-lg md:px-page-margin pt-gutter-md pb-gutter-lg flex flex-col justify-between gap-gutter-lg">
+
+      <!-- Filter Pills -->
+      <div role="tablist" aria-label="Filter collections" class="flex flex-wrap items-center gap-gutter-sm">
+        <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-pill inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-warm-gold text-midnight-ink border border-warm-gold font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span data-design-text-token="label-md">All</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="diamond" class="filter-pill inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-velvet-violet/60 backdrop-blur-md text-champagne border border-warm-gold/40 hover:border-warm-gold font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span data-design-text-token="label-md">Diamond</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="gemstone" class="filter-pill inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-velvet-violet/60 backdrop-blur-md text-champagne border border-warm-gold/40 hover:border-warm-gold font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span data-design-text-token="label-md">Gemstone</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="gold" class="filter-pill inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-velvet-violet/60 backdrop-blur-md text-champagne border border-warm-gold/40 hover:border-warm-gold font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span data-design-text-token="label-md">Gold</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="new" class="filter-pill inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-velvet-violet/60 backdrop-blur-md text-champagne border border-warm-gold/40 hover:border-warm-gold font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span data-design-text-token="label-md">New</span>
+        </button>
+      </div>
+
+      <!-- Horizontal Scroll Gallery of Four Tall Cards with Visible Thin Gold Scrollbar -->
+      <div class="gold-scrollbar w-full overflow-x-auto pt-gutter-sm pb-gutter-md">
+        <div class="flex items-stretch gap-gutter-lg min-w-max">
+
+          <!-- Card 1: Necklaces -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#necklaces" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lumen-glow group w-80 shrink-0 bg-aubergine/80 backdrop-blur-md border border-warm-gold/40 hover:border-warm-gold rounded-sm overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-2">
+            <div class="w-full h-64 overflow-hidden bg-midnight-ink border-b border-warm-gold/25">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRUwmOmec80yH6_-BN42BiwG9mgdBf1glQc102WD1pUoOYeUTlYiQtKkJzb55ElGvu9XJrewAoJeWMs0yynG-N50-m6hRxIz-Ka31b7_N_k3OMnorIJPAoPNNhhB4Q11gJcL8nljr-2e34TtElEXZ_nSMtR0lzyZzPTXcsA9MnjbB8qVp4_yzF3Sa8A1a1LlhGM3tjyDS5EzBcLZUJ1j2sMU32H-vvZoNwhw3bGMLY6VKMAjMWc9Ia5kE9MA8Qug" alt="18k gold sculptural necklace with diamond pendant" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" data-stitch-original-src="c8ec5f3c56990ad9===../../images/collection_necklaces.jpg">
+            </div>
+            <div class="p-gutter-lg flex items-end justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne">Necklaces</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey tabular-nums">24 pieces</p>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-warm-gold" aria-hidden="true" style="font-variation-settings: &#39;wght&#39; 200;">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Card 2: Earrings (Shown in Hover State with Gold Glow and Lift) -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#earrings" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="card-hovered group w-80 shrink-0 bg-aubergine/90 backdrop-blur-md border border-warm-gold rounded-sm overflow-hidden flex flex-col -translate-y-2 transition-transform duration-state-change ease-state-change">
+            <div class="relative w-full h-64 overflow-hidden bg-midnight-ink border-b border-warm-gold/50">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8BXlUyPJAls7qlAop7bexs6PGRHxyEsIItPIO8J-pDdo4jnigWQxT2dDk0T204OhaxdCuRPNxULgfgwSX5-TDmPXCHCA48dk4gbpLignvM9Co048BVeP3usZx1Y4tRKfl8le8ULMkTpzeIeZ0SMPTgTSkmqlQHrw-7tz3gguCB0ZfIv6X-GRWaWo-louIFa14J37vldanDu6chb3aKJ99yvJ8yhDym_m_Qqa6qYFvg0yVJKmUOCTkDJG0MjrT" alt="18k gold architectural drop earrings with pave diamonds" class="w-full h-full object-cover scale-105" data-stitch-original-src="1781e2793363943c===../../images/collection_earrings.jpg">
+              <!-- Tiny prismatic glint -->
+              <span aria-hidden="true" class="absolute top-4 right-4 w-1.5 h-1.5 rounded-full bg-glint-ice"></span>
+            </div>
+            <div class="p-gutter-lg flex items-end justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne">Earrings</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey tabular-nums">24 pieces</p>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-warm-gold translate-x-1" aria-hidden="true" style="font-variation-settings: &#39;wght&#39; 200;">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Card 3: Rings -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#rings" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lumen-glow group w-80 shrink-0 bg-aubergine/80 backdrop-blur-md border border-warm-gold/40 hover:border-warm-gold rounded-sm overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-2">
+            <div class="w-full h-64 overflow-hidden bg-midnight-ink border-b border-warm-gold/25">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAerebXUQMhiKvjy5LPasTpyNjzkVNyeamE8o53CALpOgKGEp253k_9fr09fjBk-KrcyZpyL8aGuqxpfRbgRoDlou_eK99AVR7qccEIyMfyFtg5BDJMldEi61WUy8BU8B88ahtWRjN48vcPchpDA7xaOFYumJfhE5NNzg3ryZfCgPj-SMGuSKQHzo-SHapVmCzOXpL5yRlniT26FOY52ljT408NbDsAILBCGE61ArHSOheoNTHKnepCk6U" alt="Sculptural 18k gold solitaire ring with emerald-cut diamond" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" data-stitch-original-src="92ce697c9b0c9bd6===../../images/collection_rings.jpg">
+            </div>
+            <div class="p-gutter-lg flex items-end justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne">Rings</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey tabular-nums">24 pieces</p>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-warm-gold" aria-hidden="true" style="font-variation-settings: &#39;wght&#39; 200;">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Card 4: Bracelets -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#bracelets" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lumen-glow group w-80 shrink-0 bg-aubergine/80 backdrop-blur-md border border-warm-gold/40 hover:border-warm-gold rounded-sm overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-2">
+            <div class="w-full h-64 overflow-hidden bg-midnight-ink border-b border-warm-gold/25">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLdKKExxz3-9-soA1qOhZbv_G91ZRztUdWCNI-a9tQ_pCuMkRziRwhwhOQjuPnF73pxWmtgY_lHnV3g2O8p-va_oZwJUUQEgo_D_xDSNvoiUldFBrZ4TUI8KdwEadkr1NbVjSPCR0dI_sJnn2ezzQPoSJJ_mTIJ0zVhdhfXH5Vh-pljYMAyvmVSx0OjQcXlcFILkd0z-CZvXEliVSK_NcUrH7R8Hi1QBYq8h2PSyYSbVAEgcdQsAHbNvrO7avj" alt="18k gold hinged cuff bracelet with flush-set diamonds" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" data-stitch-original-src="1546e1ab750b6bf1===../../images/collection_bracelets.jpg">
+            </div>
+            <div class="p-gutter-lg flex items-end justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne">Bracelets</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey tabular-nums">24 pieces</p>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-warm-gold" aria-hidden="true" style="font-variation-settings: &#39;wght&#39; 200;">arrow_forward</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const pills = document.querySelectorAll('.filter-pill');
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          pills.forEach(function (p) {
+            p.setAttribute('aria-selected', 'false');
+            p.classList.remove('bg-warm-gold', 'text-midnight-ink', 'border-warm-gold');
+            p.classList.add('bg-velvet-violet/60', 'backdrop-blur-md', 'text-champagne', 'border-warm-gold/40');
+          });
+          pill.setAttribute('aria-selected', 'true');
+          pill.classList.remove('bg-velvet-violet/60', 'backdrop-blur-md', 'text-champagne', 'border-warm-gold/40');
+          pill.classList.add('bg-warm-gold', 'text-midnight-ink', 'border-warm-gold');
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

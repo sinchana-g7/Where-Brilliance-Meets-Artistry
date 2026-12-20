@@ -1,0 +1,411 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Atelier — Bespoke</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ff132ffc860526bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-ink': '#0B0814',
+        'velvet-violet': '#1A1033',
+        'aubergine': '#231642',
+        'warm-gold': '#D9B26F',
+        'champagne': '#F3E3C3',
+        'muted-lavender-grey': '#B7AACB',
+        'glint-ice': '#D7E8FF',
+        'glint-rose': '#F2C6D0',
+        'primary': '#D9B26F',
+        'on-primary': '#0B0814',
+        'surface': '#0B0814',
+        'on-surface': '#F3E3C3',
+        'on-surface-variant': '#B7AACB',
+        'surface-container-low': '#1A1033',
+        'surface-container': '#231642',
+        'outline': '#D9B26F',
+        'outline-variant': '#3D2E5E',
+        'error': '#FFB4AB',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'loupe-glide': '360ms',
+        'surface-enter': '420ms',
+        'surface-exit': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'loupe-glide': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'loupe-glide': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .wordmark-spacing {
+      letter-spacing: 0.28em;
+    }
+    .bespoke-scrim {
+      background: radial-gradient(circle at 50% 42%, rgba(11, 8, 20, 0.56) 0%, rgba(11, 8, 20, 0.78) 100%);
+    }
+    .lumen-glow:hover {
+      box-shadow: 0 0 24px rgba(217, 178, 111, 0.3);
+    }
+    .amethyst-glow {
+      box-shadow: 0 0 30px rgba(154, 102, 232, 0.55), 0 0 12px rgba(217, 178, 111, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-midnight-ink text-champagne font-body antialiased selection:bg-warm-gold selection:text-midnight-ink">
+
+  <div class="relative w-full min-h-screen bg-midnight-ink overflow-hidden flex flex-col justify-between">
+
+    <!-- Full-bleed slightly dimmed background video -->
+    <video autoplay muted loop playsinline aria-hidden="true" class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
+      <source src="https://res.cloudinary.com/vp90xv9o/video/upload/v1797754914/Screen_5.mp4" type="video/mp4">
+    </video>
+
+    <!-- Subtle dark dimming gradient -->
+    <div aria-hidden="true" class="bespoke-scrim absolute inset-0 z-10 pointer-events-none"></div>
+
+    <!-- Top Navigation (Shell parity with Screens 1–4) -->
+    <header class="relative z-20 w-full border-b border-warm-gold/20 bg-midnight-ink/35 backdrop-blur-sm shrink-0">
+      <nav aria-label="Primary" class="max-w-full mx-auto px-gutter-lg md:px-page-margin h-20 grid grid-cols-3 items-center">
+
+        <!-- Left: Wordmark -->
+        <div class="flex items-center">
+          <a href="#top" class="font-display text-title-lg text-champagne uppercase wordmark-spacing whitespace-nowrap hover:text-warm-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">LUMEN ATELIER</span>
+          </a>
+        </div>
+
+        <!-- Centre: Navigation Links -->
+        <ul class="hidden md:flex items-center justify-center gap-gutter-xl">
+          <li>
+            <a href="#collections" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Collections</span>
+            </a>
+          </li>
+          <li>
+            <a href="#craft" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Craft</span>
+            </a>
+          </li>
+          <li>
+            <a href="#bespoke" aria-current="page" class="font-label text-label-md text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Bespoke</span>
+            </a>
+          </li>
+          <li>
+            <a href="#journal" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Journal</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right: Utility Icons -->
+        <div class="flex items-center justify-end gap-gutter-sm col-start-3">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">search</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">favorite</span>
+          </button>
+
+          <!-- Bag Icon + Gold "1" Badge -->
+          <div class="relative inline-flex items-center justify-center">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag, 1 item" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">shopping_bag</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="pointer-events-none absolute top-1 right-1 inline-flex items-center justify-center w-4 h-4 rounded-full bg-warm-gold text-midnight-ink font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">1</span>
+            </span>
+          </div>
+        </div>
+
+      </nav>
+    </header>
+
+    <!-- Main Bespoke Configurator Flow -->
+    <main class="relative z-20 flex-1 w-full max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-lg flex flex-col items-center justify-center gap-gutter-lg">
+
+      <!-- Centre Heading + Birth Month Dropdown -->
+      <div class="flex flex-col items-center text-center gap-gutter-md">
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-champagne text-balance">Choose <em class="italic text-warm-gold font-normal">your</em> light.</h1>
+
+        <!-- Birth Month Dropdown -->
+        <div class="relative inline-flex items-center">
+          <label for="birth-month-select" class="sr-only">Find by birth month</label>
+          <select id="birth-month-select" class="bg-velvet-violet/70 backdrop-blur-md text-champagne border border-warm-gold/50 hover:border-warm-gold focus:border-warm-gold focus:ring-0 rounded-full pl-gutter-lg pr-gutter-xl py-gutter-xs font-label text-label-md cursor-pointer">
+            <option value selected>Find by birth month</option>
+            <option value="amethyst">February — Amethyst</option>
+            <option value="emerald">May — Emerald</option>
+            <option value="ruby">July — Ruby</option>
+            <option value="sapphire">September — Sapphire</option>
+            <option value="topaz">November — Topaz</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Row of Five Circular Gemstone Selectors with Gold Rings -->
+      <div role="radiogroup" aria-label="Select gemstone" class="flex flex-wrap items-start justify-center gap-gutter-xl">
+
+        <!-- 1. Ruby (July) -->
+        <button type="button" role="radio" aria-checked="false" data-gem="ruby" class="gem-btn group flex flex-col items-center gap-gutter-sm cursor-pointer">
+          <span class="gem-ring w-20 h-20 rounded-full p-1 border border-warm-gold/55 group-hover:border-warm-gold bg-midnight-ink/70 transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkr5ITxLlR_yfGjEGnV8So_lhN_i5hqZxL752d8ZQCsW7qgqXY7sl27BOAl0irxCBcfZ0v4X4gBETRmkaPiiDAKhb0-4_0AaYZ8MqxKTJJviwgXclqc8o0LugLNoZtilnWCvg9yE632IoH_RS3k_zvfbTZuHi1ic6YjUoutmzpWv5gebqW7c10EDzG91cuKFTVnY_SdNh6pK5_ZVoNnSCwKuw7m9Uqi4x8y87rAJWr-eph" alt="Ruby gemstone" class="w-full h-full rounded-full object-cover" data-stitch-original-src="ee92173d4e7554c3===../../images/gem_ruby.jpg">
+          </span>
+          <span class="flex flex-col items-center">
+            <span data-design-text-token="label-md" class="gem-name font-label text-label-md text-champagne">Ruby</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey">July</span>
+          </span>
+        </button>
+
+        <!-- 2. Sapphire (September) -->
+        <button type="button" role="radio" aria-checked="false" data-gem="sapphire" class="gem-btn group flex flex-col items-center gap-gutter-sm cursor-pointer">
+          <span class="gem-ring w-20 h-20 rounded-full p-1 border border-warm-gold/55 group-hover:border-warm-gold bg-midnight-ink/70 transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAA5zjs-ylgE67vaJzgW3qV18ogHjKZ4_Z5RmN_0L4B0j62L2l7KxUGYirqiPDc5Nmse0JEuYVOJyHnHjnKCYY1hqZAbTxkiAd-0kl_2q-TlGsarQI35DNOZ6FRRZvSjfczmR3YZLo9srDbxphIww2GAeSJFk9DxhsAMnFODA3LJIjaHPJlhLmB6wWOJGVw5G17w8Nh-BaVOGbNHdJeE_Bm04Gqar7s4MqHbtSaaBpavz1ufos0" alt="Sapphire gemstone" class="w-full h-full rounded-full object-cover" data-stitch-original-src="f09fb95b19a32995===../../images/gem_sapphire.jpg">
+          </span>
+          <span class="flex flex-col items-center">
+            <span data-design-text-token="label-md" class="gem-name font-label text-label-md text-champagne">Sapphire</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey">September</span>
+          </span>
+        </button>
+
+        <!-- 3. Emerald (May) -->
+        <button type="button" role="radio" aria-checked="false" data-gem="emerald" class="gem-btn group flex flex-col items-center gap-gutter-sm cursor-pointer">
+          <span class="gem-ring w-20 h-20 rounded-full p-1 border border-warm-gold/55 group-hover:border-warm-gold bg-midnight-ink/70 transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGRF8MNq8siwhOIxmxWYxUemvwuI4XgYOy1H773b_gPrU8Ilx4xPc3xgmbkZhZjoq7IJX-TRbmmBLeb34hR40qZ00tD9FugU0cWWoJcKPUjTBF1OGBW9tyFTjnwrVpe6VHYrxVVf-BEKVCcKiYQPGLF4jwk8sGxW2sJvoztaFFBwI6WkRGXQfOzheLxryS6EXIH_Fv_xeXehxfNX4YhOB7py1Nu-0HmqzhcUBseQDvB1Hcc7tu" alt="Emerald gemstone" class="w-full h-full rounded-full object-cover" data-stitch-original-src="1de7ae00d6ef87a3===../../images/gem_emerald.jpg">
+          </span>
+          <span class="flex flex-col items-center">
+            <span data-design-text-token="label-md" class="gem-name font-label text-label-md text-champagne">Emerald</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey">May</span>
+          </span>
+        </button>
+
+        <!-- 4. Amethyst (February) — Selected with Soft Violet Glow and Label -->
+        <button type="button" role="radio" aria-checked="true" data-gem="amethyst" class="gem-btn group flex flex-col items-center gap-gutter-sm cursor-pointer">
+          <span class="gem-ring amethyst-glow w-20 h-20 rounded-full p-1 border-2 border-warm-gold bg-velvet-violet/80 transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_ECdbnv53X6rDfMRrD7wgADUl2Ot8_fAfvZkaZO21xg-pNEy-Q_0i7uJUVvMshuM-IoI5tNhYenIAjTUVZE_VcvHpjMQTrlNurOW681fHvhnNx8K7mPl365b4zNyxbIsYWjKiqBi3KMmgg6HrASpokUCl-Kz35X-kN-wUAJmo_GP19dDtH_mEx9KyyW5qtkL6GNjFYCxzHGr4vWiYZVrZ8RLXrfQUv2nbOVYWqfi9ft10CitQ" alt="Amethyst gemstone" class="w-full h-full rounded-full object-cover" data-stitch-original-src="d3983e84c436bd8c===../../images/gem_amethyst.jpg">
+          </span>
+          <span class="flex flex-col items-center">
+            <span data-design-text-token="label-md" class="gem-name font-label text-label-md text-warm-gold">Amethyst</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-champagne">February · Selected</span>
+          </span>
+        </button>
+
+        <!-- 5. Topaz (November) -->
+        <button type="button" role="radio" aria-checked="false" data-gem="topaz" class="gem-btn group flex flex-col items-center gap-gutter-sm cursor-pointer">
+          <span class="gem-ring w-20 h-20 rounded-full p-1 border border-warm-gold/55 group-hover:border-warm-gold bg-midnight-ink/70 transition-all duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVw0b66SvxaWy_TsdK2uCh16Ka-tFP9h_r1SMM7Qf3eHvGWaICu2YWNRjjjONT4ONirf4BKJcOEydMNjz0Uf5T488ukNbNCTGVM8_8sueZI_FEeQJ1ZaPZMc_jyAV7gX2DJVcI1nPhxAJe1Mq9EpFLdTGhKKCDxjlgEOcneb4tolX1lUlVSJCRO0QXSc5FuyOt1NO_jfpkTD3EQaad39VTAuvS55FrkRy_p-tEpB73trVP" alt="Topaz gemstone" class="w-full h-full rounded-full object-cover" data-stitch-original-src="1819fca7c7bbd8df===../../images/gem_topaz.jpg">
+          </span>
+          <span class="flex flex-col items-center">
+            <span data-design-text-token="label-md" class="gem-name font-label text-label-md text-champagne">Topaz</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-lavender-grey">November</span>
+          </span>
+        </button>
+
+      </div>
+
+      <!-- Glass Configurator Panel -->
+      <section aria-label="Bespoke piece configurator" class="w-full bg-velvet-violet/60 backdrop-blur-md border border-warm-gold/40 rounded-sm p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+
+        <!-- Metal Toggle (4 cols) -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-muted-lavender-grey uppercase tracking-widest">Metal</span>
+          <div role="radiogroup" aria-label="Select metal" class="grid grid-cols-3 gap-gutter-xs bg-midnight-ink/50 p-gutter-xs rounded-sm border border-warm-gold/25">
+            <button type="button" role="radio" aria-checked="true" class="metal-btn py-gutter-sm px-gutter-xs rounded-sm bg-warm-gold text-midnight-ink font-label text-label-sm transition-colors duration-state-change cursor-pointer whitespace-nowrap">
+              <span data-design-text-token="label-sm">Yellow Gold</span>
+            </button>
+            <button type="button" role="radio" aria-checked="false" class="metal-btn py-gutter-sm px-gutter-xs rounded-sm text-champagne hover:text-warm-gold font-label text-label-sm transition-colors duration-state-change cursor-pointer whitespace-nowrap">
+              <span data-design-text-token="label-sm">Rose Gold</span>
+            </button>
+            <button type="button" role="radio" aria-checked="false" class="metal-btn py-gutter-sm px-gutter-xs rounded-sm text-champagne hover:text-warm-gold font-label text-label-sm transition-colors duration-state-change cursor-pointer whitespace-nowrap">
+              <span data-design-text-token="label-sm">White Gold</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Ring Size Selector (2 cols) -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <label for="ring-size-select" data-design-text-token="label-sm" class="font-label text-label-sm text-muted-lavender-grey uppercase tracking-widest">Ring size</label>
+          <select id="ring-size-select" class="w-full bg-aubergine/80 text-champagne border border-warm-gold/45 hover:border-warm-gold focus:border-warm-gold focus:ring-0 rounded-sm py-gutter-sm px-gutter-md font-label text-label-md tabular-nums cursor-pointer">
+            <option value="5">Size 5</option>
+            <option value="6" selected>Size 6</option>
+            <option value="7">Size 7</option>
+            <option value="8">Size 8</option>
+            <option value="9">Size 9</option>
+          </select>
+        </div>
+
+        <!-- Engraving Field with Live Script Preview (6 cols) -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <label for="engraving-input" data-design-text-token="label-sm" class="font-label text-label-sm text-muted-lavender-grey uppercase tracking-widest">Engraving</label>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-gold">Live preview</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm items-center">
+            <input id="engraving-input" type="text" maxlength="28" value="For Ananya, always" aria-label="Custom engraving text" class="w-full bg-midnight-ink/60 text-champagne border border-warm-gold/45 focus:border-warm-gold focus:ring-0 rounded-sm py-gutter-sm px-gutter-md font-body text-body-md">
+            <div class="w-full bg-aubergine/70 border border-warm-gold/35 rounded-sm py-gutter-xs px-gutter-md flex items-center justify-center min-h-10">
+              <span id="engraving-preview" class="font-display italic text-title-lg text-warm-gold whitespace-nowrap">For Ananya, always</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-row CTA -->
+        <div class="lg:col-span-12 flex items-center justify-center pt-gutter-sm border-t border-warm-gold/25">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="lumen-glow inline-flex items-center justify-center bg-warm-gold text-midnight-ink border border-warm-gold rounded-sm px-gutter-xl py-gutter-md font-label text-label-lg hover:bg-champagne transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Begin your bespoke piece</span>
+          </button>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      // Live engraving preview
+      const input = document.getElementById('engraving-input');
+      const preview = document.getElementById('engraving-preview');
+      if (input && preview) {
+        input.addEventListener('input', function () {
+          preview.textContent = input.value || 'For Ananya, always';
+        });
+      }
+
+      // Metal toggle
+      const metalBtns = document.querySelectorAll('.metal-btn');
+      metalBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          metalBtns.forEach(function (b) {
+            b.setAttribute('aria-checked', 'false');
+            b.classList.remove('bg-warm-gold', 'text-midnight-ink');
+            b.classList.add('text-champagne');
+          });
+          btn.setAttribute('aria-checked', 'true');
+          btn.classList.remove('text-champagne');
+          btn.classList.add('bg-warm-gold', 'text-midnight-ink');
+        });
+      });
+
+      // Gemstone selector + birth month sync
+      const gemBtns = document.querySelectorAll('.gem-btn');
+      const monthSelect = document.getElementById('birth-month-select');
+
+      function selectGem(gemKey) {
+        gemBtns.forEach(function (btn) {
+          const isMatch = btn.getAttribute('data-gem') === gemKey;
+          btn.setAttribute('aria-checked', String(isMatch));
+          const ring = btn.querySelector('.gem-ring');
+          const name = btn.querySelector('.gem-name');
+          if (ring) {
+            ring.classList.toggle('amethyst-glow', isMatch);
+            ring.classList.toggle('border-2', isMatch);
+            ring.classList.toggle('border-warm-gold', isMatch);
+            ring.classList.toggle('border', !isMatch);
+            ring.classList.toggle('border-warm-gold/55', !isMatch);
+          }
+          if (name) {
+            name.classList.toggle('text-warm-gold', isMatch);
+            name.classList.toggle('text-champagne', !isMatch);
+          }
+        });
+      }
+
+      gemBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const key = btn.getAttribute('data-gem');
+          selectGem(key);
+          if (monthSelect) monthSelect.value = key;
+        });
+      });
+
+      if (monthSelect) {
+        monthSelect.addEventListener('change', function () {
+          if (monthSelect.value) selectGem(monthSelect.value);
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Lumen Atelier",
+  "description": "Hand-finished 18k gold fine jewellery, revealed by light. Explore curated collections, inspect pieces up close, experience craftsmanship chapters, and commission bespoke creations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

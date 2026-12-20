@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Atelier — Jewellery, revealed by light.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ff132ffc860526bb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-ink': '#0B0814',
+        'velvet-violet': '#1A1033',
+        'aubergine': '#231642',
+        'warm-gold': '#D9B26F',
+        'champagne': '#F3E3C3',
+        'muted-lavender-grey': '#B7AACB',
+        'glint-ice': '#D7E8FF',
+        'glint-rose': '#F2C6D0',
+        'primary': '#D9B26F',
+        'on-primary': '#0B0814',
+        'surface': '#0B0814',
+        'on-surface': '#F3E3C3',
+        'on-surface-variant': '#B7AACB',
+        'surface-container-low': '#1A1033',
+        'surface-container': '#231642',
+        'outline': '#D9B26F',
+        'outline-variant': '#3D2E5E',
+        'error': '#FFB4AB',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '220ms',
+        'loupe-glide': '360ms',
+        'surface-enter': '420ms',
+        'surface-exit': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'loupe-glide': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'loupe-glide': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .hero-text-scrim {
+      background:
+        linear-gradient(90deg, rgba(11, 8, 20, 0.78) 0%, rgba(11, 8, 20, 0.45) 45%, rgba(11, 8, 20, 0.08) 78%, rgba(11, 8, 20, 0.15) 100%),
+        linear-gradient(180deg, rgba(11, 8, 20, 0.55) 0%, rgba(11, 8, 20, 0) 20%, rgba(11, 8, 20, 0) 78%, rgba(11, 8, 20, 0.68) 100%);
+    }
+    .lumen-glow:hover {
+      box-shadow: 0 0 24px rgba(217, 178, 111, 0.3);
+    }
+    .loupe-ring-shadow {
+      box-shadow: 0 0 28px rgba(217, 178, 111, 0.18), inset 0 0 18px rgba(215, 232, 255, 0.06);
+    }
+    .wordmark-spacing {
+      letter-spacing: 0.28em;
+    }
+  </style>
+</head>
+<body class="bg-midnight-ink text-champagne font-body antialiased selection:bg-warm-gold selection:text-midnight-ink">
+
+  <div class="relative w-full min-h-screen bg-midnight-ink overflow-hidden flex flex-col justify-between">
+
+    <!-- Full-bleed background video (unfiltered, uncropped cover) -->
+    <video autoplay muted loop playsinline aria-hidden="true" class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
+      <source src="https://res.cloudinary.com/vp90xv9o/video/upload/v1797754789/Screen_1.mp4" type="video/mp4">
+    </video>
+
+    <!-- Subtle dark gradient scrim only where text sits over the video -->
+    <div aria-hidden="true" class="hero-text-scrim absolute inset-0 z-10 pointer-events-none"></div>
+
+    <!-- Top Navigation -->
+    <header class="relative z-20 w-full border-b border-warm-gold/20 bg-midnight-ink/25 backdrop-blur-sm">
+      <nav aria-label="Primary" class="max-w-full mx-auto px-gutter-lg md:px-page-margin h-20 grid grid-cols-3 items-center">
+
+        <!-- Left: Wordmark -->
+        <div class="flex items-center">
+          <a href="#top" class="font-display text-title-lg text-champagne uppercase wordmark-spacing whitespace-nowrap hover:text-warm-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">LUMEN ATELIER</span>
+          </a>
+        </div>
+
+        <!-- Centre: Navigation Links -->
+        <ul class="hidden md:flex items-center justify-center gap-gutter-xl">
+          <li>
+            <a href="#collections" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Collections</span>
+            </a>
+          </li>
+          <li>
+            <a href="#craft" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Craft</span>
+            </a>
+          </li>
+          <li>
+            <a href="#bespoke" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Bespoke</span>
+            </a>
+          </li>
+          <li>
+            <a href="#journal" class="font-label text-label-md text-champagne/90 hover:text-warm-gold transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Journal</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right: Utility Icons (Search, Wishlist, Bag with Gold "1" Badge) -->
+        <div class="flex items-center justify-end gap-gutter-sm col-start-3">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">search</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">favorite</span>
+          </button>
+
+          <!-- Bag Icon + Gold "1" Badge -->
+          <div class="relative inline-flex items-center justify-center">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag, 1 item" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-champagne hover:text-warm-gold hover:bg-velvet-violet/60 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;wght&#39; 200;">shopping_bag</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="pointer-events-none absolute top-1 right-1 inline-flex items-center justify-center w-4 h-4 rounded-full bg-warm-gold text-midnight-ink font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">1</span>
+            </span>
+          </div>
+        </div>
+
+      </nav>
+    </header>
+
+    <!-- Main Hero Content -->
+    <main class="relative z-20 flex-1 w-full px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 items-center">
+
+      <!-- Left-Centre Editorial Column -->
+      <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg py-section">
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-champagne text-balance">Jewellery, <em class="italic text-warm-gold font-normal">revealed</em> by light.</h1>
+
+        <!-- COMPONENT: typography-body -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-muted-lavender-grey max-w-prose text-pretty">Hand-finished in 18k gold. Set to catch every flicker.</p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="lumen-glow inline-flex items-center justify-center bg-warm-gold text-midnight-ink border border-warm-gold rounded-sm px-gutter-xl py-gutter-md font-label text-label-lg hover:bg-champagne transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Discover the Collection</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="lumen-glow inline-flex items-center justify-center bg-velvet-violet/40 backdrop-blur-md text-champagne border border-warm-gold/70 hover:border-warm-gold hover:bg-velvet-violet/70 rounded-sm px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Watch the Craft</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right-Centre Signature Element: Loupe Cursor Ring near the ring -->
+      <div class="lg:col-span-6 relative flex items-center justify-center min-h-64 pointer-events-none">
+        <div id="loupe-cursor" class="relative flex flex-col items-center gap-gutter-sm lg:translate-x-8 lg:translate-y-4 transition-transform duration-loupe-glide ease-loupe-glide">
+          <!-- Circular Loupe Ring -->
+          <div class="relative w-28 h-28 rounded-full border border-warm-gold/90 bg-velvet-violet/10 backdrop-blur-xs loupe-ring-shadow flex items-center justify-center">
+            <!-- Inner hairline reticle -->
+            <div class="w-24 h-24 rounded-full border border-warm-gold/25"></div>
+            <!-- Tiny rainbow glints (ice blue & rose, never as fills) -->
+            <span aria-hidden="true" class="absolute top-3 right-5 w-1 h-1 rounded-full bg-glint-ice"></span>
+            <span aria-hidden="true" class="absolute bottom-4 left-4 w-1 h-1 rounded-full bg-glint-rose"></span>
+          </div>
+          <!-- Loupe Label -->
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm text-champagne uppercase tracking-widest bg-midnight-ink/60 backdrop-blur-sm px-gutter-sm py-gutter-xs rounded-sm border border-warm-gold/30">Look closer</span>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Bottom Bar -->
+    <footer class="relative z-20 w-full px-gutter-lg md:px-page-margin pb-gutter-xl pt-gutter-md grid grid-cols-3 items-end">
+
+      <!-- Bottom Left: Small Caption -->
+      <div class="flex items-center">
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm text-muted-lavender-grey">The Light Edit, 2027</span>
+      </div>
+
+      <!-- Bottom Centre: Thin Vertical Line + "Scroll to reveal" -->
+      <div class="flex flex-col items-center justify-end gap-gutter-sm">
+        <div aria-hidden="true" class="w-px h-8 bg-warm-gold/70"></div>
+        <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm text-champagne/90 whitespace-nowrap">Scroll to reveal</span>
+      </div>
+
+      <!-- Bottom Right: Open breathing room -->
+      <div></div>
+
+    </footer>
+
+  </div>
+
+
+
+</body></html>
